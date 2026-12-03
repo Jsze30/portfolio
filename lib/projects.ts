@@ -125,8 +125,8 @@ export const projects: Project[] = [
     featured: false,
     screenshot: "",
     links: {
-      primary: "https://finch-intake-demo.vercel.app/",
-      github: "https://github.com/Jsze30/Finch_Intake",
+      primary: "https://legal-case-intake.vercel.app/",
+      github: "https://github.com/Jsze30/Legal_Intake",
     },
   },
   {
